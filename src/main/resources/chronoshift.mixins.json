@@ -3,6 +3,7 @@
   "package": "dev.chronoshift.mixin",
   "compatibilityLevel": "JAVA_17",
   "mixins": ["MinecraftServerMixin", "WorldChunkMixin"],
+  "client": ["ClientItemEntityMixin"],
   "injectors": {
     "defaultRequire": 1
   }

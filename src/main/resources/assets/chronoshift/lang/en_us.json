@@ -1,0 +1,9 @@
+{
+  "category.chronoshift": "ChronoShift",
+  "key.chronoshift.pause": "Toggle time pause",
+  "key.chronoshift.slow": "Slow motion ×0.25",
+  "key.chronoshift.fast": "Fast time ×4",
+  "key.chronoshift.back": "Rewind (hold)",
+  "key.chronoshift.normal": "Normal speed ×1",
+  "key.chronoshift.forward": "Fast-forward (hold)"
+}

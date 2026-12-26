@@ -1,0 +1,9 @@
+{
+  "category.chronoshift": "ChronoShift",
+  "key.chronoshift.pause": "Пауза / обычное время",
+  "key.chronoshift.slow": "Замедление ×0,25",
+  "key.chronoshift.fast": "Ускорение ×4",
+  "key.chronoshift.back": "Перемотка назад (удерживать)",
+  "key.chronoshift.normal": "Обычная скорость ×1",
+  "key.chronoshift.forward": "Перемотка вперёд (удерживать)"
+}

@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "chronoshift",
+  "version": "${version}",
+  "name": "ChronoShift",
+  "description": "Pause, speed up, slow down and rewind recorded world changes.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.chronoshift.ChronoShift"],
+    "client": ["dev.chronoshift.client.ChronoShiftClient"]
+  },
+  "mixins": ["chronoshift.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "fabric-api": "*",
+    "minecraft": "1.20.1",
+    "java": ">=17"
+  }
+}
